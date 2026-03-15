@@ -1,0 +1,57 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap');
+
+:root {
+  --app-bg: #0a0a0a;
+  --app-panel: #111111;
+  --app-panel-secondary: #1a1a1a;
+  --app-border: #2a2a2a;
+  --app-text: #e5e7eb;
+  --app-muted: #8b8b8b;
+  --app-link: #3b82f6;
+}
+
+[data-theme='light'] {
+  --app-bg: #f5f7fb;
+  --app-panel: #ffffff;
+  --app-panel-secondary: #f3f4f6;
+  --app-border: #d4d8e1;
+  --app-text: #0f172a;
+  --app-muted: #64748b;
+  --app-link: #2563eb;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', 'JetBrains Mono', 'Segoe UI', sans-serif;
+  background: var(--app-bg);
+  color: var(--app-text);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+code {
+  font-family: 'JetBrains Mono', Menlo, Monaco, Consolas, 'Courier New', monospace;
+}
+
+input, button {
+  font-family: inherit;
+}
+
+a {
+  color: var(--app-link);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}

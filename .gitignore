@@ -1,0 +1,20 @@
+node_modules/
+.env
+.env.local
+dist/
+build/
+*.log
+.DS_Store
+.vscode/
+.idea/
+
+# Backend specific
+backend/node_modules/
+backend/.env
+backend/dist/
+
+# Frontend specific
+frontend/node_modules/
+frontend/.env
+frontend/dist/
+frontend/dist-ssr/
